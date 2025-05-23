@@ -1,6 +1,6 @@
 [Welcome to the CSManager wiki!](https://github.com/aibolem/CSManager/wiki/Home)
 
-release: 
+release: https://github.com/aibolem/CSManager/releases/tag/1.901
 
 
 https://aibolem.github.io/CSManager/index.html
